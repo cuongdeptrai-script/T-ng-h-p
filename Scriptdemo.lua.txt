@@ -1,0 +1,53 @@
+loadstring(game:HttpGet(("https://raw.githubusercontent.com/daucobonhi/Ui-Redz-V2/refs/heads/main/UiREDzV2.lua")))()
+
+       local Window = MakeWindow({
+         Hub = {
+         Title = "Nam Cường hub",
+         Animation = "Chào mừng đến với LNC hub"
+         },
+        Key = {
+        KeySystem = false,
+        Title = "Key System",
+        Description = "",
+        KeyLink = "",
+        Keys = {"1234"},
+        Notifi = {
+        Notifications = true,
+        CorrectKey = "Running the Script...",
+       Incorrectkey = "The key is incorrect",
+       CopyKeyLink = "Copied to Clipboard"
+      }
+    }
+  })
+
+       MinimizeButton({
+       Image = "http://www.roblox.com/asset/?id=125088670814568",
+       Size = {60, 60},
+       Color = Color3.fromRGB(10, 10, 10),
+       Corner = true,
+       Stroke = false,
+       StrokeColor = Color3.fromRGB(255, 0, 0)
+      })
+      
+------ Tab
+     local Tab1o = MakeTab({Name = "blox fruit"})
+     local Tab2o = MakeTab({Name = "Grow a garden tower defense"})
+     
+------- BUTTON
+    
+    AddButton(Tab1o, {
+     Name = "Nam Cường hub (thử nghiệm)",
+    Callback = function()
+	  -- this script created at https://lambloxfruitscript.vercel.app/
+getgenv().ScriptTitle = "Nam Cường hub"
+getgenv().ScriptSubTitle = "(thử nghiệm)"
+getgenv().ScriptImage = "https://i.ibb.co/Kx17FCX9/e81c1854dcb705e7f6f29b9f12e6ab15.jpg"
+getgenv().ScriptAuthorName = "@lynamcuong"
+getgenv().ScriptAuthorSubTitle = "Author Info"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/hoannhatz/Script/refs/heads/main/EZScript.lua"))()
+
+AddButton(Tab2o, {
+     Name = "zone hub",
+    Callback = function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/dqtn1206/zxc/main/zonehub"))()
+    
